@@ -1,0 +1,105 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+example
+
+# generated native folders
+/ios
+/android
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.venv/
+venv/
+tf_env/
+
+# FastAPI
+.env
+
+# React Native / Expo
+node_modules/
+.expo/
+.expo-shared/
+
+# Mac
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Build files
+dist/
+build/
+
+# Tensorflow
+*.h5
+*.keras
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env.*
+
+./Backend/Model/best_pulmosense_model.keras
+./Backend/Model/respiratory-sound-database.zip
+./Backend/Model/X_data.npy
+# ML assets
+Model/
+Backend/Model/
+
+# datasets
+*.zip
+*.npy
+*.npz
+
+# TensorFlow
+*.keras
+*.h5
+
+# checkpoints
+checkpoints/
+logs/
+runs/
