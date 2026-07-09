@@ -8,7 +8,7 @@ from typing import Dict, List, Optional
 import numpy as np
 import tensorflow as tf
 
-MODEL_PATH = "/Users/aafs/Documents/Python_Projects/lungDiseaseDetection/Model/best_pulmosense_model.keras"
+MODEL_PATH = "/Users/aafs/Documents/Python_Projects/lungDiseaseDetection/Model/best_model.keras"
 CLASSES_PATH = "/Users/aafs/Documents/Python_Projects/lungDiseaseDetection/Model/classes.npy"
 
 # Module-level cache so the (large) model is loaded exactly once per process.

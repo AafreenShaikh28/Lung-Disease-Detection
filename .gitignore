@@ -103,3 +103,15 @@ Backend/Model/
 checkpoints/
 logs/
 runs/
+
+# ===== ML Dataset =====
+Model/dataset/
+Model/*.zip
+Model/*.npy
+
+# Ignore checkpoints larger than GitHub limit
+Model/*.keras
+Model/*.h5
+
+# Notebook checkpoints
+Model/.ipynb_checkpoints/
